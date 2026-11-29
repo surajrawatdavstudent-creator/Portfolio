@@ -14,7 +14,7 @@ Open [index.html](index.html) in a modern browser. The static page uses [portfol
 | --- | --- |
 | [FillSense](https://github.com/surajrawatdavstudent-creator/fillsense-water-level-monitor) | Prototype photos, wiring, and the water-level test sheet |
 | [Arduino Monitoring Dashboard](https://github.com/surajrawatdavstudent-creator/Info-Excel_dashboard) | Rebuild the Excel workbook from 22 sample records |
-| [Four-in-One Robotics Car](https://github.com/surajrawatdavstudent-creator/Four-in-One-Robotics-Car) | Planned architecture and the first motor-test record |
+| [Smart Security Monitor](https://github.com/surajrawatdavstudent-creator/Arduino-Smart-Security-Monitoring-System) | Keypad access, LCD sensing, wiring and demo |
 | [Arduino Environment Monitor](https://github.com/surajrawatdavstudent-creator/Arduino-Environment-Monitor) | Sensor wiring and the alternating LCD screens |
 
 ## Earlier application source
