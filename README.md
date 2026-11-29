@@ -1,27 +1,22 @@
-# Suraj Rawat | Engineering Portfolio Source
+# Suraj Rawat | Engineering Portfolio
 
-Source snapshot for a portfolio featuring projects in Arduino, embedded systems and robotics. The site uses React, TypeScript and Vinext and includes pages for projects, skills, qualifications and contact.
+[Open the engineering portfolio](https://surajrawatdavstudent-creator.github.io/Portfolio/)
 
-## Run the source snapshot
+A collection of Arduino, embedded-systems and robotics projects. Each featured build links to its source, evidence, and current status.
 
-1. [Download the source archive](suraj-rawat-portfolio-source.zip) and extract it.
-2. Open a terminal inside the extracted `suraj-rawat-portfolio` directory. Use Node.js 22.13 or newer.
-3. Run `npm ci`, then `npm run dev`. Open the local URL printed by the development server.
+## Run the public page locally
 
-The full application, scripts and editing guides are inside the ZIP. The GitHub Pages address returned 404 when this README was updated.
+Open [index.html](index.html) in a modern browser. The static page uses [portfolio.css](portfolio.css) and loads existing project images from the linked GitHub repositories.
 
-## Edit the portfolio
+## Featured work
 
-| Inside the extracted archive | Purpose |
+| Project | Where to start |
 | --- | --- |
-| `content/portfolio.ts` | Project entries, skills and publication settings |
-| `app/` | Routes, page templates and global styles |
-| `components/` | Shared interface and navigation |
-| `public/` | Site assets |
-| `docs/EDITING-GUIDE.md` | Content updates and adding media |
+| [FillSense](https://github.com/surajrawatdavstudent-creator/fillsense-water-level-monitor) | Prototype photos, wiring, and the water-level test sheet |
+| [Arduino Monitoring Dashboard](https://github.com/surajrawatdavstudent-creator/Info-Excel_dashboard) | Rebuild the Excel workbook from 22 sample records |
+| [Four-in-One Robotics Car](https://github.com/surajrawatdavstudent-creator/Four-in-One-Robotics-Car) | Planned architecture and the first motor-test record |
+| [Arduino Environment Monitor](https://github.com/surajrawatdavstudent-creator/Arduino-Environment-Monitor) | Sensor wiring and the alternating LCD screens |
 
-## Featured projects
+## Earlier application source
 
-- [FillSense](https://github.com/surajrawatdavstudent-creator/fillsense-water-level-monitor) measures the gap above the water and signals as it rises.
-- [Arduino Monitoring Dashboard](https://github.com/surajrawatdavstudent-creator/Info-Excel_dashboard) turns serial readings into an Excel workbook.
-- [Four-in-One Robotics Car](https://github.com/surajrawatdavstudent-creator/Four-in-One-Robotics-Car) documents the design and motor-control experiment.
+The [React and TypeScript source archive](suraj-rawat-portfolio-source.zip) contains an earlier portfolio preview and its editing guides. Extract it before running `npm ci` and `npm run dev` from the extracted project directory. The public Pages site uses the static page in this repository.
