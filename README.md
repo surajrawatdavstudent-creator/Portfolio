@@ -12,6 +12,7 @@ Open [index.html](index.html) in a modern browser. The static page uses [portfol
 
 | Project | Where to start |
 | --- | --- |
+| [TiltLab](https://github.com/surajrawatdavstudent-creator/TiltLab) | AI-assisted IMU simulation, four estimators, 100 scenario runs, reproducible data and source code |
 | [FillSense](https://github.com/surajrawatdavstudent-creator/fillsense-water-level-monitor) | Prototype photos, wiring, and the water-level test sheet |
 | [Arduino Monitoring Dashboard](https://github.com/surajrawatdavstudent-creator/Info-Excel_dashboard) | Rebuild the Excel workbook from 22 sample records |
 | [Smart Security Monitor](https://github.com/surajrawatdavstudent-creator/Arduino-Smart-Security-Monitoring-System) | Keypad access, LCD sensing, wiring and demo |
